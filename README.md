@@ -1,4 +1,3 @@
-# Smart-Number-Guessing-Game-Using-Java
 # 🎯 Smart Number Guessing Game Using Java
 
 ## 📌 Project Description
